@@ -3,8 +3,6 @@ import Footer from "@/components/Footer";
 import ProductBottleScroll from "@/components/ProductBottleScroll";
 import ProductTextOverlays from "@/components/ProductTextOverlays";
 import motion from "framer-motion"
-import featuresSection from "@/components/featuresSection";
-import IngredientsSection from "@/components/IngredientsSection";
 
 export default function Home() {
   return (
